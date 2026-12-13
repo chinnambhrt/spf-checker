@@ -4,7 +4,7 @@
   "description": "SPF (Sender Policy Framework) validator for Node.js, implementing RFC 7208",
   "main": "lib/index.js",
   "scripts": {
-    "test": "mocha test/offline.test.js",
+    "test": "mocha test/offline.js",
     "test:live": "mocha --timeout 10000 test/validate.js"
   },
   "repository": {
@@ -37,6 +37,6 @@
     "mocha": "^11.1.0"
   },
   "engines": {
-    "node": ">=18"
+    "node": ">=20"
   }
 }

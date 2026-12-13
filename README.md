@@ -57,7 +57,7 @@ npm test           # offline: 12 tests against an in-memory DNS zone
 npm run test:live  # live DNS checks against real domains
 ```
 
-The offline suite replaces Node's DNS resolvers with a fixed zone, so it is fast and never breaks because a third-party SPF record changed. CI runs it on Node.js 18, 20 and 22.
+The offline suite replaces Node's DNS resolvers with a fixed zone, so it is fast and never breaks because a third-party SPF record changed. CI runs it on Node.js 20, 22 and 24.
 
 ## License
 
